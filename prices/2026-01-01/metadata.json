@@ -1,0 +1,12 @@
+{
+  "supplier": "K-FLEX",
+  "effective_date": "2026-01-01",
+  "currency": "RUB",
+  "vat_included": true,
+  "worksheet": "Лист1",
+  "sku_field": "арт",
+  "price_field": "K-FLEX новый прайс 01.01.2026 с НДС",
+  "product_rows": 3955,
+  "availability_included": false,
+  "sha256": "7ef4610441275f5f927d411cae1d58ac6af2c415a8a3398c9cab78179a6a72c4"
+}
